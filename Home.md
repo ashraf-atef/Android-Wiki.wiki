@@ -1,0 +1,2 @@
+## how to make background shadow in android
+*[Android LinearLayout : Add border with shadow around a linearLayout](http://stackoverflow.com/questions/24095223/android-linearlayout-add-border-with-shadow-around-a-linearlayout)
