@@ -716,3 +716,24 @@ how to make alpha animation programmatically in android (way to make animation p
 https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+alpha+animation+programmatically+in+android&*
 Fade In Fade Out Android Animation in Java
 http://stackoverflow.com/questions/6796139/fade-in-fade-out-android-animation-in-java
+
+------------------------------------------------------
+
+how to add margin to last row in recylerview in android
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+add+margin+to+last+row+in+recylerview+in+android
+http://stackoverflow.com/questions/30866106/android-add-spacing-below-last-element-in-recyclerview-with-gridlayoutmanager
+
+Just add a padding and set android:clipToPadding="false"
+<RecyclerView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="8dp"
+    android:clipToPadding="false" />
+
+--------------------------------------------------------
+	
+Problems on fast scroll in recyclerview animation
+	https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=recyclerview+animation+libraries&*
+	http://stackoverflow.com/questions/26724964/how-to-animate-recyclerview-items-when-they-appear
+	
+	--------------------------------------------------------
