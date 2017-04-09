@@ -736,4 +736,325 @@ Problems on fast scroll in recyclerview animation
 	https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=recyclerview+animation+libraries&*
 	http://stackoverflow.com/questions/26724964/how-to-animate-recyclerview-items-when-they-appear
 	
-	--------------------------------------------------------
+--------------------------------------------------------
+
+how to make scroll lisitoner to scrollview in android
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+scroll+lisitoner+to+scrollview+in+android
+http://stackoverflow.com/questions/10713312/can-i-have-onscrolllistener-for-a-scrollview
+
+-------------------------------------------------------
+
+how to make action done to multiline edititext in android
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+action+done+to+multiline+edititext+in+android
+http://stackoverflow.com/questions/5014219/multiline-edittext-with-done-softinput-action-label-on-2-3
+
+-------------------------------------------------------
+
+how to change color of box of checkbox in android
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+change+color+of+box+of+checkbox+in+android
+http://stackoverflow.com/questions/5854047/how-to-change-the-color-of-a-checkbox
+
+--------------------------------------------------------
+
+how to set never shown again in alert daialog in android
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+set+never+shown+again+in+alert+daialog+in+android
+http://stackoverflow.com/questions/9550039/how-to-make-a-do-not-ask-me-again-dialog-pop-up-box-android
+
+---------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+package com.tawseela.eazy.ui.activity.routeActivity;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.support.design.widget.AppBarLayout;
+import android.support.v7.app.AppCompatActivity;
+import android.support.v7.widget.LinearLayoutManager;
+import android.support.v7.widget.RecyclerView;
+import android.support.v7.widget.Toolbar;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.view.MenuItem;
+import android.view.View;
+import android.view.animation.Animation;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ProgressBar;
+import android.widget.RelativeLayout;
+import android.widget.TextView;
+
+import com.gigamole.library.ShadowLayout;
+import com.tawseela.eazy.R;
+import com.tawseela.eazy.tawseelamodule.constant.Constant;
+import com.tawseela.eazy.ui.layoutHelper.UiHelper;
+import com.tawseela.eazy.tawseelamodule.network.local.dto.StudentDto;
+import com.tawseela.eazy.tawseelamodule.network.local.model.Route;
+import com.tawseela.eazy.ui.activity.baseActivity.BaseActivity;
+
+import butterknife.BindView;
+import butterknife.ButterKnife;
+
+public class RouteActivity extends BaseActivity implements
+        RouteActivityContract.View,
+        View.OnClickListener {
+
+    public static void start(AppCompatActivity appCompatActivity, StudentDto studentDto) {
+        Intent starter = new Intent(appCompatActivity, RouteActivity.class);
+        starter.putExtra(Constant.studentDtoKey, studentDto);
+        appCompatActivity.startActivity(starter);
+        appCompatActivity.overridePendingTransition(R.anim.forward_enter, R.anim.forward_exit);
+    }
+
+    RoutesAdaptor routesAdaptor;
+    LinearLayoutManager linearLayoutManager;
+    RouteActivityContract.Presenter routeActivityPresenter;
+    Route selectedRoute = null;
+    float selectedRoute_Y = 0;
+    boolean updateRouteLayoutMarginFlag = true;
+    boolean animationPermissionFlag = true;
+
+    @BindView(R.id.activity_route_frameLayout)
+    FrameLayout activityRouteFrameLayout;
+    @BindView(R.id.student_name_textView)
+    TextView studentNameTextView;
+    @BindView(R.id.school_name_textView)
+    TextView schoolNameTextView;
+    @BindView(R.id.routes_recycleView)
+    RecyclerView routesRecycleView;
+    @BindView(R.id.search_editText)
+    EditText searchEditText;
+    @BindView(R.id.confirm_button)
+    Button confirmButton;
+    @BindView(R.id.transparent_view)
+    View transparentView;
+    @BindView(R.id.route_row_layout)
+    RelativeLayout routeRowLayout;
+    @BindView(R.id.toolbar)
+    Toolbar toolbar;
+    @BindView(R.id.route_name_textView)
+    TextView routeNameTextView;
+    @BindView(R.id.route_description_textView)
+    TextView routeDescriptionTextView;
+    @BindView(R.id.route_price_textView)
+    TextView routePriceTextView;
+    @BindView(R.id.progressBar)
+    ProgressBar progressBar;
+    @BindView(R.id.appBar)
+    AppBarLayout appBarLayout;
+    @BindView(R.id.shadow_layout)
+    ShadowLayout shadowLayout;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_route);
+        ButterKnife.bind(this);
+        routeActivityPresenter = new RouteActivityPresenter(this);
+        routeActivityPresenter.initialize();
+        initializeView();
+    }
+
+    @Override
+    protected void onStart() {
+        super.onStart();
+        routeActivityPresenter.sendGetRoutesRequest(studentDto.getStudent().getSchoolId());
+    }
+
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        routeActivityPresenter.resume();
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        routeActivityPresenter.pause();
+    }
+
+    @Override
+    protected void onStop() {
+        super.onStop();
+        backAction(false);
+        routesAdaptor.clear();
+    }
+
+    @Override
+    public boolean onOptionsItemSelected(MenuItem item) {
+        switch (item.getItemId()) {
+            case android.R.id.home:
+                this.finish();
+                overridePendingTransition(R.anim.backward_enter, R.anim.backward_exit);
+                return true;
+            default:
+                return super.onOptionsItemSelected(item);
+        }
+
+
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (transparentView.getVisibility() == View.VISIBLE) {
+            backAction(true);
+        } else {
+            this.finish();
+            overridePendingTransition(R.anim.backward_enter, R.anim.backward_exit);
+        }
+    }
+
+    @Override
+    public void initializeView() {
+        mUtilites.overrideFont(getBaseContext(), activityRouteFrameLayout);
+        UiHelper.updateActionBar(this, toolbar);
+        UiHelper.rotateButtonDrawable(getBaseContext(), R.drawable.chevron_right, mUtilites.rotation, confirmButton);
+
+        routesRecycleView.setHasFixedSize(true);
+        linearLayoutManager = new LinearLayoutManager(getBaseContext());
+        routesRecycleView.setLayoutManager(linearLayoutManager);
+        routesAdaptor = new RoutesAdaptor(this);
+        routesRecycleView.setAdapter(routesAdaptor);
+        searchEditText.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                routesAdaptor.getFilter().filter(s.toString());
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+
+            }
+        });
+        transparentView.setOnClickListener(this);
+        confirmButton.setOnClickListener(this);
+        schoolNameTextView.setText(studentDto.getStudent().getSchoolName());
+        studentNameTextView.setText(studentDto.getStudent().getStudentName());
+    }
+
+    @Override
+    public void updateProgressBarVisibility(int mode) {
+        progressBar.setVisibility(mode);
+    }
+
+    @Override
+    public void updateView(Route route, int adaptorPosition, float y) {
+        if (updateRouteLayoutMarginFlag) {
+            updateRouteLayoutMarginFlag = false;
+            FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) routeRowLayout.getLayoutParams();
+            layoutParams.setMargins(0, appBarLayout.getBottom() + 10, 0, 0);
+        }
+        updateTransparentLayoutVisibility(View.VISIBLE);
+        selectedRoute_Y = y;
+        routeRowLayout.startAnimation(UiHelper.fadeTranslationAnimation(
+                y,
+                0,
+                0,
+                1,
+                0,
+                Constant.ROUTE_CARD_TRANSLATION_DURATION,
+                Constant.FADE_DURATION));
+        shadowLayout.startAnimation(UiHelper.fadeTranslationAnimation(
+                y,
+                0,
+                0,
+                1,
+                Constant.ROUTE_CONFIRM_BUTTON_DURATION,
+                Constant.ROUTE_CARD_TRANSLATION_DURATION,
+                Constant.FADE_DURATION));
+        setSelectedRoute(route);
+        mUtilites.hideKeyBoard(getCurrentFocus(), getBaseContext());
+    }
+
+    @Override
+    public void updateTransparentLayoutVisibility(int mode) {
+        transparentView.setVisibility(mode);
+        routeRowLayout.setVisibility(mode);
+    }
+
+    @Override
+    public void setSelectedRoute(Route route) {
+        selectedRoute = route;
+        routeNameTextView.setText(route.getName());
+        routeDescriptionTextView.setText(route.getDescription());
+        routePriceTextView.setText(String.valueOf(route.getPrice() + getString(R.string.EGP)));
+    }
+
+    @Override
+    public void backAction(boolean animationFlag) {
+        if (animationFlag) {
+            if (animationPermissionFlag) {
+                animationPermissionFlag = false;
+                shadowLayout.startAnimation(UiHelper.fadeTranslationAnimation(
+                        0,
+                        selectedRoute_Y,
+                        1,
+                        0,
+                        0,
+                        Constant.ROUTE_CARD_TRANSLATION_DURATION,
+                        Constant.FADE_DURATION));
+
+                Animation animation = UiHelper.fadeTranslationAnimation(
+                        0,
+                        selectedRoute_Y,
+                        1,
+                        0,
+                        Constant.ROUTE_CONFIRM_BUTTON_DURATION,
+                        Constant.ROUTE_CARD_TRANSLATION_DURATION,
+                        Constant.FADE_DURATION);
+
+                animation.setAnimationListener(new Animation.AnimationListener() {
+                    @Override
+                    public void onAnimationStart(Animation animation) {
+
+                    }
+
+                    @Override
+                    public void onAnimationEnd(Animation animation) {
+                        updateTransparentLayoutVisibility(View.GONE);
+                        animationPermissionFlag = true;
+
+                    }
+
+                    @Override
+                    public void onAnimationRepeat(Animation animation) {
+
+                    }
+                });
+                routeRowLayout.startAnimation(animation);
+            }
+        } else {
+            updateTransparentLayoutVisibility(View.GONE);
+        }
+    }
+
+    @Override
+    public void onClick(View v) {
+        switch (v.getId()) {
+            case R.id.transparent_view:
+                backAction(true);
+                break;
+            case R.id.confirm_button:
+                routeActivityPresenter.confirmRouteAction();
+                break;
+        }
+    }
+
+
+}
+
