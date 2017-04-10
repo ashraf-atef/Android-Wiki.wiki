@@ -762,3 +762,18 @@ http://stackoverflow.com/questions/9550039/how-to-make-a-do-not-ask-me-again-dia
 
 ---------------------------------------------------------
 
+how to change font of alert dialog in android
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+change+font+of+alert+dialog+in+android
+
+http://stackoverflow.com/questions/13051956/how-to-set-custom-font-for-alert-dialog-in-android
+
+------------------------------------------------------------
+
+how to change color of alrert dialog buttons
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+change+color+of+alrert+dialog+buttons
+
+http://stackoverflow.com/questions/27965662/how-can-i-change-default-dialog-button-text-color-in-android-5
+
+--------------------------------------------------------------
