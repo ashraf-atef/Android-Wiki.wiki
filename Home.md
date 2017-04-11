@@ -777,3 +777,21 @@ https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=
 http://stackoverflow.com/questions/27965662/how-can-i-change-default-dialog-button-text-color-in-android-5
 
 --------------------------------------------------------------
+
+how to slide from last page to first page in viewpager
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+slide+from+last+page+to+first+page+in+viewpager
+http://stackoverflow.com/questions/21368693/how-to-do-circular-scrolling-on-viewpager
+
+-------------------------------------------------------------
+
+how to make animation  transition in viewpager in android
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+animation++transition+in+viewpager+in+android
+
+http://blog.rhesoft.com/2015/03/20/tutorial-viewpagertransforms-library-animations-for-transforming-viewpager-on-android-studio/ (somebody mention library in first comment in 
+https://github.com/Cleveroad/SlidingTutorial-Android)
+
+https://medium.com/@BashaChris/the-android-viewpager-has-become-a-fairly-popular-component-among-android-apps-its-simple-6bca403b16d4
+
+---------------------------------------------------------------
+
