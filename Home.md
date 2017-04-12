@@ -704,6 +704,8 @@ https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=
 http://frogermcs.github.io/instamaterial-recyclerview-animations-done-right/ (BOF)
 http://stackoverflow.com/questions/26724964/how-to-animate-recyclerview-items-when-they-appear
 
+how to animate visible items of recyclerview from bottom to top
+http://frogermcs.github.io/recyclerview-animations-androiddevsummit-write-up/
 ----------------------------------------------
 
 how to make recycler view items animatie sequenical
