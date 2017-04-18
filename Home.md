@@ -808,3 +808,33 @@ https://developer.android.com/training/location/index.html
 https://developer.android.com/training/location/retrieve-current.html#last-known
 
 -------------------------------------------------------------------
+
+how to get height of realative layotu in android
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+get+height+of+realative+layotu+in+android
+
+http://stackoverflow.com/questions/20547974/how-to-get-programatically-width-and-height-of-relative-linear-layout-in-andro
+
+---------------------------------------------------------------------
+
+how to makwe scale animation in android programmatically
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+makwe+scale+animation+in+android+programmatically
+http://stackoverflow.com/questions/7414065/android-scale-animation-on-view
+
+----------------------------------------------------------------------
+
+how to make pin marker in center of maps like uber activity in android
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+pin+marker+in+center+of+maps+like+uber+activity+in+android
+
+http://stackoverflow.com/questions/27504606/how-to-implement-draggable-map-like-uber-android-update-with-change-location
+
+-----------------------------------------------------------------------
+
+how to make on scroll listener to recyclerview in android
+
+https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+on+scroll+listener+to+recyclerview+in+android
+
+http://stackoverflow.com/questions/31000964/how-to-implement-setonscrolllistener-in-recyclerview
+
+----------------------------------------------------------------------
