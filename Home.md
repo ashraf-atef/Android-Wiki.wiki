@@ -796,6 +796,4 @@ https://github.com/Cleveroad/SlidingTutorial-Android)
 https://medium.com/@BashaChris/the-android-viewpager-has-become-a-fairly-popular-component-among-android-apps-its-simple-6bca403b16d4
 
 ---------------------------------------------------------------
-##[how to make on map hold listener in android](https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=how+to+make+on+map+hold+listener+in+android)
 
-[Google Maps Android API v2 - detect touch on map](http://stackoverflow.com/questions/14013002/google-maps-android-api-v2-detect-touch-on-map)
