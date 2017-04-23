@@ -838,3 +838,23 @@ https://www.google.com.eg/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=
 http://stackoverflow.com/questions/31000964/how-to-implement-setonscrolllistener-in-recyclerview
 
 ----------------------------------------------------------------------
+
+Google Maps Android API v2 - detect touch on map
+
+http://stackoverflow.com/questions/14013002/google-maps-android-api-v2-detect-touch-on-map
+
+----------------------------------------------------------------------
+
+Android “elevation” not showing a shadow
+
+http://stackoverflow.com/questions/27477371/android-elevation-not-showing-a-shadow/27518160#27518160
+
+---------------------------------------------------------------------
+how to check that scroll end in google maps in androdi
+
+http://stackoverflow.com/questions/17108592/how-to-detect-user-scroll-event-in-google-maps-v2-for-android
+
+http://dimitar.me/how-to-detect-a-user-pantouchdrag-on-android-map-v2/
+
+we can use setOnCameraMoveStartedListener and setOnCameraIdleListener [detect touch on map]
+--------------------------------------------------------------------
