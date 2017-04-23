@@ -858,3 +858,10 @@ http://dimitar.me/how-to-detect-a-user-pantouchdrag-on-android-map-v2/
 
 we can use setOnCameraMoveStartedListener and setOnCameraIdleListener [detect touch on map]
 --------------------------------------------------------------------
+
+MVP tutorial from THawary
+https://viblo.asia/ChauBaoLong/posts/qzaGzLWrkyO
+https://github.com/pedrovgs/EffectiveAndroidUI
+https://github.com/googlesamples/android-architecture/tree/todo-mvp/todoapp/app/src/main/java/com/example/android/architecture/blueprints/todoapp
+
+--------------------------------------------------------------------------------
