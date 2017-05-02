@@ -880,3 +880,14 @@ http://stackoverflow.com/questions/37678248/in-what-period-does-the-firebases-ap
 --------------------------------------
 how to prevent alert dialog from dismiss if user touch the screen
 http://stackoverflow.com/questions/20141863/how-can-i-avoid-dismissing-my-alertdialog-builder-dialog-when-the-user-touch-the
+--------------------------------------
+
+how to prevent positive button in alert dialog from dismiss it
+http://stackoverflow.com/questions/26086848/android-dont-dismiss-alertdialog-after-clicking-positivebutton
+
+--------------------------------------
+
+how to handle back press when dialog is appear
+http://stackoverflow.com/questions/10346011/how-to-handle-back-button-with-in-the-dialog
+
+-------------------------------------
