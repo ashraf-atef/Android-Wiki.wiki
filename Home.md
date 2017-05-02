@@ -865,3 +865,18 @@ https://github.com/pedrovgs/EffectiveAndroidUI
 https://github.com/googlesamples/android-architecture/tree/todo-mvp/todoapp/app/src/main/java/com/example/android/architecture/blueprints/todoapp
 
 --------------------------------------------------------------------------------
+
+shared transaction in android
+
+https://www.google.com.eg/search?q=shared+transation+in+android&oq=shared+transation+in+android&aqs=chrome..69i57.8093j0j7&sourceid=chrome&ie=UTF-8#q=shared+transaction+in+android
+
+http://www.androidauthority.com/using-shared-element-transitions-activities-fragments-631996/
+
+---------------------------------------------------------------------------------
+
+when fcm token expired in android
+http://stackoverflow.com/questions/37678248/in-what-period-does-the-firebases-app-token-changes-and-how-to-manage-it
+
+--------------------------------------
+how to prevent alert dialog from dismiss if user touch the screen
+http://stackoverflow.com/questions/20141863/how-can-i-avoid-dismissing-my-alertdialog-builder-dialog-when-the-user-touch-the
