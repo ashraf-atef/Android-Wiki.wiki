@@ -891,3 +891,9 @@ how to handle back press when dialog is appear
 http://stackoverflow.com/questions/10346011/how-to-handle-back-button-with-in-the-dialog
 
 -------------------------------------
+
+ul does not work in html in android
+http://stackoverflow.com/questions/3150400/html-list-tag-not-working-in-android-textview-what-can-i-do
+http://stackoverflow.com/questions/11214001/show-ul-li-in-android-textview (Good Solution)
+
+------------------------------------
