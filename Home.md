@@ -897,3 +897,8 @@ http://stackoverflow.com/questions/3150400/html-list-tag-not-working-in-android-
 http://stackoverflow.com/questions/11214001/show-ul-li-in-android-textview (Good Solution)
 
 ------------------------------------
+
+public api to get address from latitude & longitude
+http://stackoverflow.com/questions/19511597/how-to-get-address-location-from-latitude-and-longitude-in-google-map
+
+-----------------------------------
