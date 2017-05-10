@@ -902,3 +902,9 @@ public api to get address from latitude & longitude
 http://stackoverflow.com/questions/19511597/how-to-get-address-location-from-latitude-and-longitude-in-google-map
 
 -----------------------------------
+
+how to set delete intent to notification
+http://stackoverflow.com/questions/13028122/how-to-use-delete-intent-to-perform-some-action-on-clear-notification
+
+http://stackoverflow.com/questions/12654820/is-it-possible-to-check-if-a-notification-is-visible-or-canceled#comment57576057_12660451
+----------------------------------
