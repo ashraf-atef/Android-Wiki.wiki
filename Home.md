@@ -908,3 +908,16 @@ http://stackoverflow.com/questions/13028122/how-to-use-delete-intent-to-perform-
 
 http://stackoverflow.com/questions/12654820/is-it-possible-to-check-if-a-notification-is-visible-or-canceled#comment57576057_12660451
 ----------------------------------
+
+how to remove some activities from backstack in android
+http://stackoverflow.com/questions/5001882/how-to-clear-specific-activity-from-the-stack-history
+
+----------------------------------
+
+how to start activity for result in android
+http://stackoverflow.com/questions/10407159/how-to-manage-startactivityforresult-on-android
+
+----------------------------------
+
+set result does not work in android
+http://stackoverflow.com/questions/2679250/setresult-does-not-work-when-back-button-pressed
