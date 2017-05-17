@@ -13,3 +13,6 @@
 * sudo apt-get upgrade.
 * sudo dpkg -i + file.deb
 * sudo apt-get install-f
+
+### issues
+* [Install rar](https://askubuntu.com/questions/73760/how-do-i-get-rar-package)
