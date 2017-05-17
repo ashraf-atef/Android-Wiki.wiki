@@ -11,3 +11,5 @@
 ### commands
 * sudo apt-get udpate.
 * sudo apt-get upgrade.
+* sudo dpkg -i + file.deb
+* sudo apt-get install-f
