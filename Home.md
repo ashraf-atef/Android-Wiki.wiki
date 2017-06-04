@@ -921,3 +921,12 @@ http://stackoverflow.com/questions/10407159/how-to-manage-startactivityforresult
 
 set result does not work in android
 http://stackoverflow.com/questions/2679250/setresult-does-not-work-when-back-button-pressed
+
+----------------------------------
+
+Final solution to make activity title in center
+https://stackoverflow.com/questions/8607707/how-to-set-a-custom-font-in-the-actionbar-title (Doesn't work with inflating)
+
+https://stackoverflow.com/questions/18418635/how-to-align-title-at-center-of-actionbar-in-default-themetheme-holo-light --------------> (Good Way)
+
+---------------------------------
