@@ -936,3 +936,8 @@ https://www.sitepoint.com/creating-an-ios-style-swipe-button-for-android/
 
 how to use swipe gesture in android
 https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures
+
+---------------------------------
+
+How do you set the title color for the new Toolbar?
+https://stackoverflow.com/questions/26852108/how-do-you-set-the-title-color-for-the-new-toolbar --> (try it)
