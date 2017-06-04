@@ -930,3 +930,9 @@ https://stackoverflow.com/questions/8607707/how-to-set-a-custom-font-in-the-acti
 https://stackoverflow.com/questions/18418635/how-to-align-title-at-center-of-actionbar-in-default-themetheme-holo-light --------------> (Good Way)
 
 ---------------------------------
+
+how to make swipe button in android
+https://www.sitepoint.com/creating-an-ios-style-swipe-button-for-android/
+
+how to use swipe gesture in android
+https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-swipe-gestures
