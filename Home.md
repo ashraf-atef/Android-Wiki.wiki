@@ -941,3 +941,33 @@ https://stackoverflow.com/questions/4139288/android-how-to-handle-right-to-left-
 
 How do you set the title color for the new Toolbar?
 https://stackoverflow.com/questions/26852108/how-do-you-set-the-title-color-for-the-new-toolbar --> (try it)
+
+--------------------------------
+### how to make navigation drawable in android
+
+[navigation drawer with navigation view]
+(http://www.journaldev.com/9958/android-navigation-drawer-example-tutorial)
+
+[navigation drawer with navigation view]
+(https://github.com/ashraf-atef/Movie-App/blob/master/app/src/main/java/com/example/ashraf/movieapp/UI/Activity/MainActivity.java)
+
+--------------------------------
+### how to change menu items from fragment in android
+
+[How to change Menu Item icon from fragment?]
+(https://stackoverflow.com/questions/33246533/how-to-change-menu-item-icon-from-fragment)
+
+----------------------------------
+### how to change color and font of menu item in android
+
+[Action Bar menu item text color]
+(https://stackoverflow.com/questions/18015010/action-bar-menu-item-text-color)
+
+----------------------------------
+
+how to change font of menu item in android
+
+[How to set custom typeface to items in NavigationView?]
+(https://stackoverflow.com/questions/30668346/how-to-set-custom-typeface-to-items-in-navigationview)
+
+----------------------------------
