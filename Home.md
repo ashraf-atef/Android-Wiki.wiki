@@ -970,4 +970,25 @@ how to change font of menu item in android
 [How to set custom typeface to items in NavigationView?]
 (https://stackoverflow.com/questions/30668346/how-to-set-custom-typeface-to-items-in-navigationview)
 
-----------------------------------
+-------------------------------------------------------------------------------------------------------
+(Abdo 28/2/2016 -> 6/6/2016)
+Infinitive View Pager
+https://github.com/waylife/InfiniteViewPager
+https://github.com/antonyt/InfiniteViewPager
+------------------------------------------------
+MVP
+https://github.com/antoniolg/androidmvp
+https://github.com/googlesamples/android-architecture/tree/todo-mvp
+https://github.com/googlesamples/android-architecture/tree/todo-mvp-dagger/
+------------------------------------------------
+
+https://github.com/chrisjenx/Calligraphy
+https://github.com/chrisjenx/Calligraphy/pull/195(issue Support Regular/Bold/Italic based on textStyle attribute #195)
+
+-----------------------------------------------
+
+zelezny plugin with butter knife
+https://github.com/avast/android-butterknife-zelezny
+
+----------------------------------------------------------------------------------------------------------
+
