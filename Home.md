@@ -992,3 +992,17 @@ https://github.com/avast/android-butterknife-zelezny
 
 ----------------------------------------------------------------------------------------------------------
 
+how to set size width dp programmatically android
+https://stackoverflow.com/questions/5255184/android-and-setting-width-and-height-programmatically-in-dp-units
+
+-------------------------------------------------
+
+how to make width of view equal size of another in android
+https://stackoverflow.com/questions/9977721/how-to-set-width-which-is-equal-to-another-widget-on-android
+
+------------------------------------------------
+
+how to add footer to navigationview in android
+https://stackoverflow.com/questions/30543605/how-to-add-footer-to-navigationview-android-support-design-library
+
+----------------------------------------------
