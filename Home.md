@@ -1006,3 +1006,33 @@ how to add footer to navigationview in android
 https://stackoverflow.com/questions/30543605/how-to-add-footer-to-navigationview-android-support-design-library
 
 ----------------------------------------------
+how to handle touch listeners in recycler view
+
+https://stackoverflow.com/questions/36290055/preventing-recyclerview-from-consuming-touch-events (Try Question Solution with custom recyclerview)
+
+it didn't work with  return super.onInterceptTouchEvent(event);, it worked with return false;
+
+ @Override
+    public boolean onInterceptTouchEvent(MotionEvent event) {
+        if (event.getAction() == MotionEvent.ACTION_DOWN && this.getScrollState() == RecyclerView.SCROLL_STATE_SETTLING) {
+            this.stopScroll();
+        }
+        return false;
+    }
+
+
+-------------------------------------------
+
+how to handle touch listeners in nested scroll
+https://stackoverflow.com/questions/12660624/handle-touch-events-in-scrollview-android
+
+------------------------------------------
+
+how to change icon of overflow button in android
+https://stackoverflow.com/questions/9733312/changing-overflow-icon-in-the-action-bar
+
+-----------------------------------------
+actionbar nice example 
+how to make down menu in action bar in android
+http://www.androidhive.info/2013/11/android-working-with-action-bar/
+---------------------------------------
