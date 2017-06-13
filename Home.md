@@ -1036,3 +1036,43 @@ actionbar nice example
 how to make down menu in action bar in android
 http://www.androidhive.info/2013/11/android-working-with-action-bar/
 ---------------------------------------
+
+how to set default language of app in android
+https://stackoverflow.com/questions/9679574/android-is-there-any-way-to-change-the-default-language-of-android-to-new-lang
+
+---------------------------------------
+
+recyclerview handling different type of row inflating
+https://stackoverflow.com/questions/25914003/recyclerview-and-handling-different-type-of-row-inflation
+
+----------------------------------------
+
+how to set layout_below in relativelayout programmatically
+https://stackoverflow.com/questions/3277196/can-i-set-androidlayout-below-at-runtime-programmatically
+
+----------------------------------------
+
+how to remove global observer tree in android
+https://stackoverflow.com/questions/26192686/remove-listener-from-viewtreeobserver
+
+---------------------------------------
+
+tablayout example
+http://www.truiton.com/2015/06/android-tabs-example-fragments-viewpager/
+
+--------------------------------------
+
+how to make down border to textview in android
+https://stackoverflow.com/questions/1598119/is-there-an-easy-way-to-add-a-border-to-the-top-and-bottom-of-an-android-view
+
+--------------------------------------
+
+how to increase margin between tablayout  items
+https://stackoverflow.com/questions/36548875/how-to-add-margin-between-tabs-in-tablayout
+
+-------------------------------------
+
+how to change font size of item of tab layout
+https://stackoverflow.com/questions/34173080/android-font-size-of-tabs
+
+-------------------------------------
