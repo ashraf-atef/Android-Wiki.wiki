@@ -1073,6 +1073,15 @@ https://stackoverflow.com/questions/36548875/how-to-add-margin-between-tabs-in-t
 -------------------------------------
 
 how to change font size of item of tab layout
-https://stackoverflow.com/questions/34173080/android-font-size-of-tabs
+https://stackoverflow.com/questions/34173080/android-font-size-of-tabs (it mayn't work)
 
+https://stackoverflow.com/questions/31471177/text-size-of-android-design-tablayout-tabs (Answer with rate 86 has worked)
+
+<android.support.design.widget.TabLayout
+            app:tabTextAppearance="@style/MineCustomTabText"
+            ...
+            />
 -------------------------------------
+ripple effect doesn't applied in cardviews click in android
+
+https://stackoverflow.com/questions/26942434/ripple-effect-on-android-lollipop-cardview
