@@ -1085,3 +1085,10 @@ https://stackoverflow.com/questions/31471177/text-size-of-android-design-tablayo
 ripple effect doesn't applied in cardviews click in android
 
 https://stackoverflow.com/questions/26942434/ripple-effect-on-android-lollipop-cardview
+
+------------------------------------
+
+how to change font size of menu item in android
+https://stackoverflow.com/questions/29844064/how-to-change-the-menu-text-size
+
+-----------------------------------
