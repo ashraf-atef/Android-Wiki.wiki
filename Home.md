@@ -949,7 +949,7 @@ https://stackoverflow.com/questions/26852108/how-do-you-set-the-title-color-for-
 (http://www.journaldev.com/9958/android-navigation-drawer-example-tutorial)
 
 [navigation drawer with navigation view]
-(https://github.com/ashraf-atef/Movie-App/blob/master/app/src/main/java/com/example/ashraf/movieapp/UI/Activity/MainActivity.java)
+(http://www.androidhive.info/2013/11/android-sliding-menu-using-navigation-drawer/)
 
 --------------------------------
 ### how to change menu items from fragment in android
