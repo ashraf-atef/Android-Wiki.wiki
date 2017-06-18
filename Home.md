@@ -1092,3 +1092,43 @@ how to change font size of menu item in android
 https://stackoverflow.com/questions/29844064/how-to-change-the-menu-text-size
 
 -----------------------------------
+
+how to change icon of ActionBarDrawerToggle in android
+https://stackoverflow.com/questions/29960503/how-can-i-change-the-actionbardrawertoggle-icon-android
+
+---------------------------------
+
+how to make gradient drawable programmatically
+https://stackoverflow.com/questions/6115715/how-do-i-programmatically-set-the-background-color-gradient-on-a-custom-title-ba
+
+---------------------------------
+
+how to change app bar shadow value in android
+https://stackoverflow.com/questions/26575197/no-shadow-by-default-on-toolbar(doesn't work good with cardview)
+
+------------------------------------
+
+how to open navigation view from left in android
+https://stackoverflow.com/questions/18547277/how-to-set-navigation-drawer-to-be-opened-from-right-to-left (the answer was a lead to solve the problem)
+
+----------------------------------
+
+how to change font size of navigation view items in android
+https://stackoverflow.com/questions/31204320/how-can-i-change-the-navigationviews-item-text-size
+
+----------------------------------
+
+how to remove default cardview padding under android lollipop
+https://stackoverflow.com/questions/31299577/android-cardview-remove-padding
+
+---------------------------------
+
+how to make only down shadow in cardview in android
+
+search for there commands 
+                     android:clipToPadding="false"
+                     android:clipChildren="false"
+https://stackoverflow.com/questions/41615468/how-to-add-shadow-on-cardview-aligned-to-bottom-of-parent
+
+-------------------------------
+
