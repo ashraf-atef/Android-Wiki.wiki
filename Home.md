@@ -1131,4 +1131,37 @@ search for there commands
 https://stackoverflow.com/questions/41615468/how-to-add-shadow-on-cardview-aligned-to-bottom-of-parent
 
 -------------------------------
+how to change font type of tab layout
+
+https://stackoverflow.com/questions/31067265/change-the-font-of-tab-text-in-android-design-support-tablayout
+
+ private void changeTabsFont() {
+
+        ViewGroup vg = (ViewGroup) tabLayout.getChildAt(0);
+        int tabsCount = vg.getChildCount();
+        for (int j = 0; j < tabsCount; j++) {
+            ViewGroup vgTab = (ViewGroup) vg.getChildAt(j);
+            int tabChildsCount = vgTab.getChildCount();
+            for (int i = 0; i < tabChildsCount; i++) {
+                View tabViewChild = vgTab.getChildAt(i);
+                if (tabViewChild instanceof TextView) {
+                    ((TextView) tabViewChild).setTypeface(Font.getInstance().getTypeFace(), Typeface.NORMAL);
+                }
+            }
+        }
+    } 
+
+answer with rate 12 (helpful Calligraphy library)
+void changeFontInViewGroup(ViewGroup viewGroup, String fontPath) {
+    for (int i = 0; i < viewGroup.getChildCount(); i++) {
+        View child = viewGroup.getChildAt(i);
+        if (TextView.class.isAssignableFrom(child.getClass())) {
+            CalligraphyUtils.applyFontToTextView(child.getContext(), (TextView) child, fontPath);
+        } else if (ViewGroup.class.isAssignableFrom(child.getClass())) {
+            changeFontInViewGroup((ViewGroup) viewGroup.getChildAt(i), fontPath);
+        }
+    }
+}
+
+-------------------------------------------------
 
