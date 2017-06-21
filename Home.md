@@ -1165,3 +1165,10 @@ void changeFontInViewGroup(ViewGroup viewGroup, String fontPath) {
 
 -------------------------------------------------
 
+how to remove elevation of app bar in android
+https://stackoverflow.com/questions/31247041/android-i-cannot-remove-elevation-shadow-on-my-toolbar
+
+-------------------------------------------------
+
+how to make select listener in tablayout in android
+https://stackoverflow.com/questions/31172729/how-to-get-current-selected-tab-index-in-tablayout (deprecated)
