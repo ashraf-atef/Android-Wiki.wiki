@@ -1172,3 +1172,26 @@ https://stackoverflow.com/questions/31247041/android-i-cannot-remove-elevation-s
 
 how to make select listener in tablayout in android
 https://stackoverflow.com/questions/31172729/how-to-get-current-selected-tab-index-in-tablayout (deprecated)
+
+---------------------------------------------------------------------
+
+gcalender get cinsance require api 24
+https://stackoverflow.com/questions/38291088/calender-getinstance-gives-error-in-android-studio
+
+
+how to make dialog date picker in android
+http://androidopentutorials.com/android-datepickerdialog-on-edittext-click-event/
+
+android datepicker example
+https://www.javatpoint.com/android-datepicker-example
+
+------------------------------------ related 
+
+how to make date picker in android
+https://stackoverflow.com/questions/14933330/datepicker-how-to-popup-datepicker-when-click-on-edittext
+
+how to add cancel and ok button to date picker in android
+https://stackoverflow.com/questions/2928902/how-do-i-detect-a-cancel-click-of-the-datepicker-dialog
+
+-----------------------------------------------------------------------
+
