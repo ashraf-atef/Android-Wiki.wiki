@@ -1195,3 +1195,93 @@ https://stackoverflow.com/questions/2928902/how-do-i-detect-a-cancel-click-of-th
 
 -----------------------------------------------------------------------
 
+how to make radio box in android
+https://stackoverflow.com/questions/18179124/android-getting-value-from-selected-radiobutton
+
+--------------------------------------
+
+how to change icon of radio button in android
+https://stackoverflow.com/questions/29411752/custom-icon-for-a-radio-button
+
+--------------------------------------
+
+how to margin between circle of radio button and text
+https://stackoverflow.com/questions/2134591/add-margin-between-a-radiobutton-and-its-label-in-android
+
+--------------------------------------
+
+how to set drawable of edittext in top left
+https://stackoverflow.com/questions/31480785/align-drawable-to-top-left-corner-in-multiline-edittext
+
+--------------------------------------
+
+datepicker library android
+https://github.com/wdullaer/MaterialDateTimePicker
+
+---------------------------------------
+
+how to rotate button drawable in xml in android
+https://stackoverflow.com/questions/8716289/is-it-possible-to-rotate-a-drawable-in-the-xml-description
+
+--------------------------------------
+
+how to check if soft keyboard is open or not
+https://stackoverflow.com/questions/4745988/how-do-i-detect-if-software-keyboard-is-visible-on-android-device
+    https://stackoverflow.com/questions/2150078/how-to-check-visibility-of-software-keyboard-in-android
+
+-------------------------------------
+
+how to make button drawable beside text in android
+https://stackoverflow.com/questions/14668219/aligning-drawableleft-with-text-of-button
+
+------------------------------------
+
+how to get fragment manager from context
+https://stackoverflow.com/questions/10689997/fragmentmanager-from-context
+
+-----------------------------------
+
+android.app.ContextImpl cannot be cast to android.support.v7.app.AppCompatActivity
+https://stackoverflow.com/questions/6119248/java-lang-classcastexception-android-app-contextimpl
+
+----------------------------------
+
+how to get current fragment on frame in android
+https://stackoverflow.com/questions/9294603/get-currently-displayed-fragment
+
+----------------------------------
+
+how to set left corner radius to drawable programmatically
+https://stackoverflow.com/questions/11447835/change-corner-radius-of-drawable-programmatically
+
+-----------------------------------
+
+how to set shadow to app bar in android
+https://stackoverflow.com/questions/31115531/add-elevation-shadow-on-toolbar-for-pre-lollipop-devices
+
+-----------------------------------
+
+app:elevation doesn't work
+https://stackoverflow.com/questions/27477371/android-elevation-not-showing-a-shadow
+
+-----------------------------------
+
+how to change the color of status bar in android
+https://stackoverflow.com/questions/22192291/how-to-change-the-status-bar-color-in-android
+
+-----------------------------------
+
+change font color status bar android
+https://stackoverflow.com/questions/38382283/change-status-bar-text-color-when-primarydark-is-white
+
+----------------------------------
+
+how to pass intent from activity to fragment in android
+https://stackoverflow.com/questions/12739909/send-data-from-activity-to-fragment-in-android
+
+---------------------------------
+
+how to make navigation drawer open over status bar
+https://stackoverflow.com/questions/26745300/navigation-drawer-semi-transparent-over-status-bar-not-working
+
+-------------------------------
