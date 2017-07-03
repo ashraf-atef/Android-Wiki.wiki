@@ -1285,3 +1285,29 @@ how to make navigation drawer open over status bar
 https://stackoverflow.com/questions/26745300/navigation-drawer-semi-transparent-over-status-bar-not-working
 
 -------------------------------
+
+how to remove all fragment from backstack
+https://stackoverflow.com/questions/6186433/clear-back-stack-using-fragments
+
+-------------------------------
+
+how to change color of app bar shadow in android
+https://stackoverflow.com/questions/11448679/how-can-i-have-a-drop-shadow-on-my-actionbar-actionbarsherlock
+
+-------------------------------
+
+set custom animation doesn't work in android
+https://stackoverflow.com/questions/11041325/android-custom-animation-on-fragment-transaction-not-running
+
+-------------------------------
+
+how to remove first added fragment from stack
+https://stackoverflow.com/questions/9033019/removing-a-fragment-from-the-back-stack
+
+--------------------------------
+
+how to handle backpress in fragment android
+https://stackoverflow.com/questions/27717127/how-to-handle-backpress-with-fragment
+
+
+-------------------------------
