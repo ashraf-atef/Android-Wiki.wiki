@@ -1311,3 +1311,8 @@ https://stackoverflow.com/questions/27717127/how-to-handle-backpress-with-fragme
 
 
 -------------------------------
+
+how to customize google maps color in android
+https://stackoverflow.com/questions/17931275/styling-google-map-in-android
+
+--------------------------------
