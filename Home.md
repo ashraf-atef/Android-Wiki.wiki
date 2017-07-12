@@ -1316,3 +1316,83 @@ how to customize google maps color in android
 https://stackoverflow.com/questions/17931275/styling-google-map-in-android
 
 --------------------------------
+
+Refreshing OAuth token with okhttp interceptors.
+https://gist.github.com/alex-shpak/da1e65f52dc916716930
+
+--------------------------------
+
+requestdisallowintercepttouchevent not working in scroll view
+https://stackoverflow.com/questions/15062365/how-to-work-when-listview-inside-the-scrollview (Answer with rate 5 worked with me)
+
+-------------------------------
+
+how to change corner radius of drawable in android
+https://stackoverflow.com/questions/11447835/change-corner-radius-of-drawable-programmatically
+
+-------------------------------
+
+what the eight values of setCornerRadius function in android
+https://stackoverflow.com/questions/41986094/draw-round-corners-on-top-left-top-right-bottom-left-bottom-right-using-path-and/41997425#41997425
+
+
+-------------------------------
+
+how to set view in center of parent programmatically in android
+https://stackoverflow.com/questions/3985787/android-relativelayout-programmatically-set-centerinparent
+
+-------------------------------
+
+title of toolbar not in center when togglebutton appear
+https://stackoverflow.com/questions/33664466/android-centre-title-with-navigation-drawer
+
+-------------------------------
+
+how to prevent tablayout scrolling 
+https://stackoverflow.com/questions/33127720/how-to-enable-disable-toolbar-scrolling-programmatically-when-using-design-suppo
+
+------------------------------
+
+how to scroll toolbar in android
+https://android.jlelse.eu/scrolling-behavior-for-appbars-in-android-41aff9c5c468
+
+------------------------------
+
+how to check navigation view is open or not
+https://stackoverflow.com/questions/21633791/how-to-detect-if-navigation-drawer-is-open
+
+-------------------------------
+
+reversible content in tablayout
+https://mobikul.com/make-viewpager-swipe-rtl/
+http://techqa.info/programming/question/34567372/tab-layout-swipe-direction
+https://github.com/diego-gomez-olvera/RtlViewPager
+http://blog.dision.co/2016/01/19/change-viewpager-swipe-direction-easily/
+
+-----------------------------
+
+commitAllowingStateLoss vs commit
+https://stackoverflow.com/questions/16748398/what-is-the-difference-between-commit-and-commitallowingstateloss-in-fragmen
+
+------------------------------
+
+how to make sheet in android
+http://www.truiton.com/2016/07/android-bottom-sheet-example/
+
+
+how to set peekhight to BottomSheetDialogFragment
+https://stackoverflow.com/questions/35634292/how-do-i-change-the-default-height-of-a-bottomsheetdialog
+
+
+how to make bottom sheet in android like uber
+https://stackoverflow.com/questions/34160423/how-to-mimic-google-maps-bottom-sheet-3-phases-behavior
+
+
+https://stackoverflow.com/questions/37335366/sliding-up-image-with-official-support-library-23-x-bottomsheet-like-google-ma/37474350#37474350
+https://github.com/miguelhincapie/CustomBottomSheetBehavior
+
+
+android sheet libraries
+https://github.com/Flipboard/bottomsheet
+
+------------------------------------------------
