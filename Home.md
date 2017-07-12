@@ -1396,3 +1396,8 @@ android sheet libraries
 https://github.com/Flipboard/bottomsheet
 
 ------------------------------------------------
+
+how to set integer value in valuse in android
+https://stackoverflow.com/questions/23546154/how-to-define-and-use-an-integer-value-in-android-resources
+
+-----------------------------------------------
