@@ -1403,3 +1403,15 @@ https://stackoverflow.com/questions/23546154/how-to-define-and-use-an-integer-va
 -----------------------------------------------***&***
 how to set style to textview in android
 https://stackoverflow.com/questions/3142067/android-set-style-in-code
+
+-----------------------------------------------
+
+how to open soft keyboard on edittext from fragment
+https://stackoverflow.com/questions/10508363/show-keyboard-for-edittext-when-fragment-starts
+
+----------------------------------------------
+
+open google map with latitude and longitude android
+https://stackoverflow.com/questions/22704451/open-google-maps-through-intent-for-specific-location-in-android
+
+----------------------------------------------
