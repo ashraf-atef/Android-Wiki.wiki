@@ -1415,3 +1415,19 @@ open google map with latitude and longitude android
 https://stackoverflow.com/questions/22704451/open-google-maps-through-intent-for-specific-location-in-android
 
 ----------------------------------------------
+
+how to make recycler view scroll horizontal
+https://stackoverflow.com/questions/28460300/how-to-build-a-horizontal-listview-with-recyclerview
+
+----------------------------------------------
+
+how to prevent recyclerview from scloring by the user
+https://stackoverflow.com/questions/30531091/how-to-disable-recyclerview-scrolling
+
+---------------------------------------------
+
+how to handle back press in fragment (doesn't work probably)
+https://stackoverflow.com/questions/7992216/android-fragment-handle-back-button-press
+
+---------------------------------------------
+
