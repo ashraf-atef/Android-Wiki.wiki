@@ -1,3 +1,7 @@
+You can't specify target table 'NAME' for update in FROM clause
+https://stackoverflow.com/questions/17742214/you-cant-specify-target-table-name-for-update-in-from-clause
+
+
 ## how to make background shadow in android
 * [Android LinearLayout : Add border with shadow around a linearLayout](http://stackoverflow.com/questions/24095223/android-linearlayout-add-border-with-shadow-around-a-linearlayout)
 
