@@ -1435,3 +1435,17 @@ https://stackoverflow.com/questions/7992216/android-fragment-handle-back-button-
 
 ---------------------------------------------
 
+how to prevent back press to close keyboard in android
+https://stackoverflow.com/questions/27721709/prevent-softkeyboard-dismiss-on-the-android-back-button-press
+
+--------------------------------------------
+
+how to make viewpager instantiate item each time
+https://stackoverflow.com/questions/10046484/instantiate-all-items-in-view-pager-android
+
+--------------------------------------------
+
+how to prevent scroll in viewpager in android
+https://stackoverflow.com/questions/9650265/how-do-disable-paging-by-swiping-with-finger-in-viewpager-but-still-be-able-to-s
+
+--------------------------------------------
