@@ -1449,3 +1449,26 @@ how to prevent scroll in viewpager in android
 https://stackoverflow.com/questions/9650265/how-do-disable-paging-by-swiping-with-finger-in-viewpager-but-still-be-able-to-s
 
 --------------------------------------------
+
+Fragment is recreate on back press from other Fragment
+https://stackoverflow.com/questions/24990868/fragment-is-recreate-on-back-press-from-other-fragment
+
+--------------------------------------------
+
+how to margin toast in android
+https://stackoverflow.com/questions/21905615/what-do-margin-values-for-a-toast-do
+
+--------------------------------------------
+
+how to detect click with on touch listener in android
+https://stackoverflow.com/questions/17831395/how-can-i-detect-a-click-in-an-ontouch-listener
+
+-------------------------------------------
+
+how to get screen width in android
+https://stackoverflow.com/questions/1016896/get-screen-dimensions-in-pixels
+
+
+--------------------------------------------
+
+
