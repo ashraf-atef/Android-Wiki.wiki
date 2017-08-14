@@ -1471,4 +1471,33 @@ https://stackoverflow.com/questions/1016896/get-screen-dimensions-in-pixels
 
 --------------------------------------------
 
+lazy loading library
+http://facebook.github.io/shimmer-android/
 
+--------------------------------------------
+
+QR Code Libraries
+https://github.com/kenglxn/QRGen
+https://github.com/dlazaro66/QRCodeReaderView
+
+--------------------------------------------
+
+how to delete shared prefernce while uninstall app
+https://stackoverflow.com/questions/15873066/how-to-remove-shared-preference-while-application-uninstall-in-android
+
+tools:replace="android:allowBackup"
+https://stackoverflow.com/questions/25981156/tools-replace-not-replacing-in-android-manifest
+
+--------------------------------------------
+
+how to make status bar font color balck in andorid
+https://stackoverflow.com/questions/33008118/android-how-to-modify-the-font-color-of-status-bar
+
+--------------------------------------------
+
+How to define dimens.xml for every different screen size in android?(NEED MORE SEARCH)
+
+http://www.techrepublic.com/blog/software-engineer/support-different-android-device-configurations-with-dimension-resources/
+https://stackoverflow.com/questions/32860815/how-to-define-dimens-xml-for-every-different-screen-size-in-android
+
+---------------------------------------------
