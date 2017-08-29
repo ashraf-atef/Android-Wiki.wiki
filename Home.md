@@ -1501,3 +1501,13 @@ http://www.techrepublic.com/blog/software-engineer/support-different-android-dev
 https://stackoverflow.com/questions/32860815/how-to-define-dimens-xml-for-every-different-screen-size-in-android
 
 ---------------------------------------------
+
+how to remove padding top in textview in android
+https://stackoverflow.com/questions/4768738/android-textview-remove-spacing-and-padding-on-top-and-bottom
+
+---------------------------------------------
+
+Arabic number in Arabic text in Android
+https://stackoverflow.com/questions/34266789/arabic-number-in-arabic-text-in-android
+
+---------------------------------------------
