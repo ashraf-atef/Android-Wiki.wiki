@@ -1510,4 +1510,98 @@ https://stackoverflow.com/questions/4768738/android-textview-remove-spacing-and-
 Arabic number in Arabic text in Android
 https://stackoverflow.com/questions/34266789/arabic-number-in-arabic-text-in-android
 
+----------------------------------------------- Tracking Component -----------------------------------------------------------------------
+
+Action cable client library 
+https://github.com/hosopy/actioncable-client-java
+
 ---------------------------------------------
+
+android location manager documentation and tutorial
+https://www.androidhive.info/2012/07/android-gps-location-manager-tutorial/
+https://developer.android.com/reference/android/location/LocationManager.html
+https://developer.android.com/guide/topics/location/strategies.html
+
+----------------------------------------------
+
+Location Manager Library
+https://github.com/yayaa/LocationManager
+
+-----------------------------------------------
+
+fusedlocationproviderapi vs locationmanager
+https://stackoverflow.com/questions/33022662/android-locationmanager-vs-google-play-services (Good Answer) (
+https://developer.android.com/guide/topics/location/strategies.html,
+https://developer.android.com/training/location/retrieve-current.html#play-services )
+
+https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderApi
+
+-------------------------------------------
+
+FusedLocationProviderClient vs Locationclient vs google api client
+http://www.tothenew.com/blog/googles-fused-location-api-for-android/ (not answer but may add some knowlage)
+https://appsgit.com/googles-fused-location-api-vs-androids-location-api/
+
+------------------------------------------
+
+Google play service installation conflicts
+
+Error:(28, 13) Failed to resolve: com.google.android.gms:play-services-location:11.2.0
+https://stackoverflow.com/questions/45692460/failed-to-resolve-com-google-android-gmsplay-services-in-intellij-idea-with-gr
+
+Error:Conflict with dependency 'com.google.code.findbugs:jsr305' in project ':app'. Resolved versions for app (3.0.2) and test app (2.0.1) differ. See http://g.co/androidstudio/app-test-app-conflict for details.
+https://stackoverflow.com/questions/37347326/errorconflict-with-dependency-com-google-code-findbugsjsr305
+--------------------------------------------
+
+how to make foresground service
+http://www.truiton.com/2014/10/android-foreground-service-example/
+
+--------------------------------------------
+
+(Realm Library Objects)
+Object is no longer valid to operate on. Was it deleted by another thread?
+https://github.com/realm/realm-java/issues/1206
+
+Parcelable encountered IOException writing serializable object (name = io.realm.TripRealmProxy)
+https://github.com/realm/realm-java/issues/1903
+Answer in (cmelchior commented on Dec 11, 2015) -> [realm.copyFromRealm()]
+
+-------------------------------------------
+
+how to check if intent has specific key
+https://stackoverflow.com/questions/8255618/check-if-extras-are-set-or-not
+
+------------------------------------------
+Alarm Manager
+
+android alarmmanager example
+http://stacktips.com/tutorials/android/repeat-alarm-example-in-android (Good Example)
+
+(Alarm Manager Documentation)
+https://developer.android.com/reference/android/app/AlarmManager.html#ELAPSED_REALTIME_WAKEUP
+
+how to make alarmmanager each 2 minutes in android
+https://stackoverflow.com/questions/7687427/fire-alarm-manager-in-every-5-min-android
+
+
+intent doesn't pass to bradcast receiver
+https://stackoverflow.com/questions/18649728/android-cannot-pass-intent-extras-though-alarmmanager
+
+log doesn't work in broadcast receiver
+No Answer Found
+
+------------------------------------------
+
+how to check gps is on or off in android
+https://stackoverflow.com/questions/4300572/android-gps-on-or-off-state
+
+how to open gps in android
+https://stackoverflow.com/questions/9928256/how-to-turn-on-the-gps-on-android
+
+
+----------------------------------------
+
+convert android app to third party library
+http://nemanjakovacevic.net/blog/english/2013/04/28/converting-android-app-to-library/
+
+---------------------------------------------------------------------------------------------------------------------------
