@@ -1605,3 +1605,9 @@ convert android app to third party library
 http://nemanjakovacevic.net/blog/english/2013/04/28/converting-android-app-to-library/
 
 ---------------------------------------------------------------------------------------------------------------------------
+try to understand This:
+
+Dagger 2 and Base Classes — Generics and Presenter injection
+https://medium.com/@patrykpoborca/dagger-2-and-base-classes-generics-and-presenter-injection-7d82053080c
+
+--------------------------------------------------------------------------------------------------------------------------
