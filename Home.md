@@ -1611,3 +1611,9 @@ Dagger 2 and Base Classes — Generics and Presenter injection
 https://medium.com/@patrykpoborca/dagger-2-and-base-classes-generics-and-presenter-injection-7d82053080c
 
 --------------------------------------------------------------------------------------------------------------------------
+
+how to get current context outside activity in android
+Static way to get 'Context' on Android?
+https://stackoverflow.com/questions/2002288/static-way-to-get-context-on-android
+
+--------------------------------------------------------------------------------------------------------------------------
