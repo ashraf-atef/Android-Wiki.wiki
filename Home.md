@@ -1624,12 +1624,12 @@ https://stackoverflow.com/questions/2002288/static-way-to-get-context-on-android
 * Vogella [tutorial](http://www.vogella.com/tutorials/RxJava/article.html#exercise-first-steps-with-rxjava-and-rxandroid) is awesome resource to learn more.
 	*  In this articles Vogella uses version 2 of RX take care of that.
 * How to add [lambda expressions](https://guides.codepath.com/android/Lambda-Expressions) to android app.
-* What is the difference between Rx bus such as otto bus and event bus and Rx this an awesome atricle that shows the [difference](https://lorentzos.com/rxjava-as-event-bus-the-right-way-10a36bdd49ba).
+* What is the difference between Rx bus such as otto bus and event bus and Rx, this is an awesome atricle that shows the [difference](https://lorentzos.com/rxjava-as-event-bus-the-right-way-10a36bdd49ba).
 * How to use [retrofit with RX](https://medium.com/3xplore/handling-api-calls-using-retrofit-2-and-rxjava-2-1871c891b6ae).
-* Learn more in RX with [code path tutorial](https://github.com/codepath/android_guides/wiki/RxJava).
+* Learn more about RX with [code path tutorial](https://github.com/codepath/android_guides/wiki/RxJava).
 * Make a quick revision about RX with [Denlew Blog](http://blog.danlew.net/2014/09/15/grokking-rxjava-part-1/).
 	* take care there are 4 parts.
 * Nice article about how to handle [Backpressure](https://medium.com/@srinuraop/rxjava-backpressure-3376130e76c1).
 * Nice [playlist](https://torrentz2.eu/9004eeef96375d986ab7967d0e5bc0e63b6593dc) that shows the powerful of RX.
 	* In this playlist Russell uses version 1 of RX take care of that.
-* The main source of [RX Wiki](https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava).
+* The main resource of [RX Wiki](https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava).
