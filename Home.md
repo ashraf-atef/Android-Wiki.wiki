@@ -1633,3 +1633,7 @@ https://stackoverflow.com/questions/2002288/static-way-to-get-context-on-android
 * Nice [playlist](https://torrentz2.eu/9004eeef96375d986ab7967d0e5bc0e63b6593dc) that shows the powerful of RX.
 	* In this playlist Russell uses version 1 of RX take care of that.
 * The main resource of [RX Wiki](https://github.com/ReactiveX/RxJava/wiki/How-To-Use-RxJava).
+------------------------------------------------------------------------------------------------------
+How to get current location [full example]
+https://github.com/googlesamples/android-play-location/blob/8163f9f91bbb1ca6ed6470f5458b7c6c7e6f7ef7/LocationSettings/app/src/main/java/com/google/android/gms/location/sample/locationsettings/MainActivity.java
+	
