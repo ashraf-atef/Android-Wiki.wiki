@@ -1652,3 +1652,11 @@ https://stackoverflow.com/questions/40069503/should-i-use-fragments-or-activitie
 how to set cutom size to floating action button
 https://stackoverflow.com/questions/32283719/how-to-make-custom-size-of-floatingactionbutton
 -------------------------------------------------------------------------------------------------------
+how to use resources auto in style in android
+app namespace not found in styles.xml in res folder
+https://stackoverflow.com/questions/28790055/app-namespace-not-found-in-styles-xml-in-res-folder
+-------------------------------------------------------------------------------------------------------
+how to make circular camera view in adroid
+Android: I need a circular camera preview. How to achieve it?
+https://stackoverflow.com/questions/23136695/android-i-need-a-circular-camera-preview-how-to-achieve-it
+-------------------------------------------------------------------------------------------------------
