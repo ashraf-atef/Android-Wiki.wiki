@@ -1636,4 +1636,19 @@ https://stackoverflow.com/questions/2002288/static-way-to-get-context-on-android
 ------------------------------------------------------------------------------------------------------
 How to get current location [full example]
 https://github.com/googlesamples/android-play-location/blob/8163f9f91bbb1ca6ed6470f5458b7c6c7e6f7ef7/LocationSettings/app/src/main/java/com/google/android/gms/location/sample/locationsettings/MainActivity.java
-	
+------------------------------------------------------------------------------------------------------
+how to covert long to days hours minutes and seconds in java
+https://stackoverflow.com/questions/11357945/java-convert-seconds-into-day-hour-minute-and-seconds-using-timeunit
+-------------------------------------------------------------------------------------------------------
+how to map json to generic class in gson in android
+https://futurestud.io/tutorials/gson-advanced-generics
+-------------------------------------------------------------------------------------------------------
+REST API Error Codes 101
+http://blog.restcase.com/rest-api-error-codes-101/
+-------------------------------------------------------------------------------------------------------
+how to make decision of use fragment or activity
+https://stackoverflow.com/questions/40069503/should-i-use-fragments-or-activities-for-my-app
+-------------------------------------------------------------------------------------------------------
+how to set cutom size to floating action button
+https://stackoverflow.com/questions/32283719/how-to-make-custom-size-of-floatingactionbutton
+-------------------------------------------------------------------------------------------------------
