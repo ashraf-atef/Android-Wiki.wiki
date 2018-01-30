@@ -1660,3 +1660,6 @@ how to make circular camera view in adroid
 Android: I need a circular camera preview. How to achieve it?
 https://stackoverflow.com/questions/23136695/android-i-need-a-circular-camera-preview-how-to-achieve-it
 -------------------------------------------------------------------------------------------------------
+constrain layout wrap content exceed the parent
+https://stackoverflow.com/questions/40850966/wrap-content-view-inside-a-constraintlayout-stretches-outside-the-screen
+-------------------------------------------------------------------------------------------------------
