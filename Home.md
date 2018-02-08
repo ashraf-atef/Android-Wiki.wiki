@@ -1663,3 +1663,8 @@ https://stackoverflow.com/questions/23136695/android-i-need-a-circular-camera-pr
 constrain layout wrap content exceed the parent
 https://stackoverflow.com/questions/40850966/wrap-content-view-inside-a-constraintlayout-stretches-outside-the-screen
 -------------------------------------------------------------------------------------------------------
+Resize screen which bottom padding when open soft keyboard
+https://github.com/mikepenz/MaterialDrawer/blob/develop/library/src/main/java/com/mikepenz/materialdrawer/util/KeyboardUtil.java
+-------------------------------------------------------------------------------------------------------
+how to make fixed pin marker on center of map in android
+https://stackoverflow.com/questions/27015282/center-fixed-marker-in-android-v2-mapview
