@@ -1668,3 +1668,7 @@ https://github.com/mikepenz/MaterialDrawer/blob/develop/library/src/main/java/co
 -------------------------------------------------------------------------------------------------------
 how to make fixed pin marker on center of map in android
 https://stackoverflow.com/questions/27015282/center-fixed-marker-in-android-v2-mapview
+-------------------------------------------------------------------------------------------------------
+how to make textView complete with dots in android
+https://stackoverflow.com/questions/10748796/android-how-to-limit-width-of-textview-and-add-three-dots-at-the-end-of-text
+-------------------------------------------------------------------------------------------------------
