@@ -1672,3 +1672,15 @@ https://stackoverflow.com/questions/27015282/center-fixed-marker-in-android-v2-m
 how to make textView complete with dots in android
 https://stackoverflow.com/questions/10748796/android-how-to-limit-width-of-textview-and-add-three-dots-at-the-end-of-text
 -------------------------------------------------------------------------------------------------------
+how to open contacts intent in android
+https://stackandroid.com/tutorial/contact-picker-using-intent-android-tutorial/
+https://stackoverflow.com/questions/866769/how-to-call-android-contacts-list (Correct answer for handling result return from contact intent)
+
+Don't forget asking for permission(java.lang.SecurityException: Permission Denia)
+https://stackoverflow.com/questions/5233543/java-lang-securityexception-trying-to-read-from-android-contacts-uri
+
+Use content resolver instead deprecated manged query 
+https://stackoverflow.com/questions/12714701/deprecated-managedquery-issue
+-----------------------------------------------------------------------------------------------------------
+Set user visibility hint issue
+https://medium.com/@youngam/android-detect-if-fragment-is-visible-to-user-c4f8709ffddb
