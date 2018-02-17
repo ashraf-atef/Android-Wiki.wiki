@@ -1684,3 +1684,7 @@ https://stackoverflow.com/questions/12714701/deprecated-managedquery-issue
 -----------------------------------------------------------------------------------------------------------
 Set user visibility hint issue
 https://medium.com/@youngam/android-detect-if-fragment-is-visible-to-user-c4f8709ffddb
+-----------------------------------------------------------------------------------------------------------
+how to appromxiate floatin java(For convert distance between locations from meters to mille)
+https://stackoverflow.com/questions/153724/how-to-round-a-number-to-n-decimal-places-in-java
+-----------------------------------------------------------------------------------------------------------
