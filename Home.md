@@ -1688,3 +1688,9 @@ https://medium.com/@youngam/android-detect-if-fragment-is-visible-to-user-c4f870
 how to appromxiate floatin java(For convert distance between locations from meters to mille)
 https://stackoverflow.com/questions/153724/how-to-round-a-number-to-n-decimal-places-in-java
 -----------------------------------------------------------------------------------------------------------
+how to detect that string is arabic in java
+https://stackoverflow.com/questions/15107313/how-to-determine-a-string-is-english-or-arabic
+-----------------------------------------------------------------------------------------------------------
+nested scroll scroll to first item of recyclerview in android
+https://stackoverflow.com/questions/31860185/nested-recyclerview-scrolls-to-the-first-item-on-notifyitemchanged
+-----------------------------------------------------------------------------------------------------------
