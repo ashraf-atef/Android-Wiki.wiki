@@ -1696,3 +1696,13 @@ https://stackoverflow.com/questions/31860185/nested-recyclerview-scrolls-to-the-
 -----------------------------------------------------------------------------------------------------------
 how to mock function with custom object parameter in mocketro
 https://stackoverflow.com/questions/34587744/mock-a-method-with-an-object-parameter-with-mockito
+-----------------------------------------------------------------------------------------------------------
+dagger sub component example ina android
+https://proandroiddev.com/dagger-2-part-ii-custom-scopes-component-dependencies-subcomponents-697c1fa1cfc
+
+problems woth singletons when using component dependencies android
+https://stackoverflow.com/questions/46195553/component-unscoped-may-not-reference-scoped-bindings
+
+https://stackoverflow.com/questions/28170292/problems-with-singletons-when-using-component-dependencies
+https://stackoverflow.com/questions/40745279/dagger-2-provide-same-instance-between-multiple-component-with-same-scope-on-di\
+-----------------------------------------------------------------------------------------------------------
