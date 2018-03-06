@@ -1694,3 +1694,5 @@ https://stackoverflow.com/questions/15107313/how-to-determine-a-string-is-englis
 nested scroll scroll to first item of recyclerview in android
 https://stackoverflow.com/questions/31860185/nested-recyclerview-scrolls-to-the-first-item-on-notifyitemchanged
 -----------------------------------------------------------------------------------------------------------
+how to mock function with custom object parameter in mocketro
+https://stackoverflow.com/questions/34587744/mock-a-method-with-an-object-parameter-with-mockito
