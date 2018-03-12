@@ -1706,3 +1706,6 @@ https://stackoverflow.com/questions/46195553/component-unscoped-may-not-referenc
 https://stackoverflow.com/questions/28170292/problems-with-singletons-when-using-component-dependencies
 https://stackoverflow.com/questions/40745279/dagger-2-provide-same-instance-between-multiple-component-with-same-scope-on-di\
 -----------------------------------------------------------------------------------------------------------
+How to unregister BroadcastReceiver
+https://stackoverflow.com/questions/7439041/how-to-unregister-broadcastreceiver
+-----------------------------------------------------------------------------------------------------------
