@@ -1709,3 +1709,5 @@ https://stackoverflow.com/questions/40745279/dagger-2-provide-same-instance-betw
 How to unregister BroadcastReceiver
 https://stackoverflow.com/questions/7439041/how-to-unregister-broadcastreceiver
 -----------------------------------------------------------------------------------------------------------
+Activity lifecycle article
+https://medium.com/google-developers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab
