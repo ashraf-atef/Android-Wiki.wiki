@@ -1711,3 +1711,6 @@ https://stackoverflow.com/questions/7439041/how-to-unregister-broadcastreceiver
 -----------------------------------------------------------------------------------------------------------
 Activity lifecycle article
 https://medium.com/google-developers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab
+-----------------------------------------------------------------------------------------------------------
+Wow example for implement nice MVP architecture 
+https://medium.com/android-bits/android-app-from-scratch-part-1-model-view-presenter-b5f629f2d9a1
