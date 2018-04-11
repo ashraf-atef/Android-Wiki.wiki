@@ -1714,3 +1714,9 @@ https://medium.com/google-developers/the-android-lifecycle-cheat-sheet-part-i-si
 -----------------------------------------------------------------------------------------------------------
 Wow example for implement nice MVP architecture 
 https://medium.com/android-bits/android-app-from-scratch-part-1-model-view-presenter-b5f629f2d9a1
+-----------------------------------------------------------------------------------------------------------
+how to prevent starting the same activity when activity is runing
+https://stackoverflow.com/questions/8077728/how-to-prevent-the-activity-from-loading-twice-on-pressing-the-button
+-----------------------------------------------------------------------------------------------------------
+Android triangle (arrow) defined as an XML shape
+https://looksok.wordpress.com/2013/08/24/android-triangle-arrow-defined-as-an-xml-shape/
