@@ -1720,3 +1720,43 @@ https://stackoverflow.com/questions/8077728/how-to-prevent-the-activity-from-loa
 -----------------------------------------------------------------------------------------------------------
 Android triangle (arrow) defined as an XML shape
 https://looksok.wordpress.com/2013/08/24/android-triangle-arrow-defined-as-an-xml-shape/
+-----------------------------------------------------------------------------------------------------------
+How to prevent click on recyclerview inside a parent recyclerview
+1. Parent Recycler
+ <android.support.v7.widget.RecyclerView
+        android:descendantFocusability="blocksDescendants"
+
+2. Child Recycler
+  <com.tawseela.eazyapp.common.widget.UntouchableRecyclerView
+            android:focusable="false"
+            android:clickable="false"
+            android:descendantFocusability="blocksDescendants"
+            android:focusableInTouchMode="false"
+
+3. UntouchableRecyclerView
+public class UntouchableRecyclerView extends RecyclerView {
+
+    public UntouchableRecyclerView(Context context) {
+        super(context);
+    }
+
+    public UntouchableRecyclerView(Context context, AttributeSet attrs) {
+        super(context, attrs);
+    }
+
+    public UntouchableRecyclerView(Context context, AttributeSet attrs, int defStyleAttr) {
+        super(context, attrs, defStyleAttr);
+    }
+
+    @Override
+    public boolean onTouchEvent(MotionEvent e) {
+        return false;
+    }
+}
+4. Child Recycler 
+  childRecyclerView.setLayoutFrozen(true);
+-----------------------------------------------------------------------------------------------------------
+
+
+     
+
