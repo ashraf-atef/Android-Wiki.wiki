@@ -1756,7 +1756,12 @@ public class UntouchableRecyclerView extends RecyclerView {
 4. Child Recycler 
   childRecyclerView.setLayoutFrozen(true);
 -----------------------------------------------------------------------------------------------------------
-
-
-     
-
+use multidexing application
+https://stackoverflow.com/questions/26609734/how-to-enable-multidexing-with-the-new-android-multidex-support-library
+-----------------------------------------------------------------------------------------------------------
+how to make edittext grvity depend on device language
+https://stackoverflow.com/questions/34275076/use-locale-ltr-rtl-for-gravity-in-textview
+-----------------------------------------------------------------------------------------------------------
+animated value android
+https://medium.com/mindorks/android-property-animation-the-valueanimator-4ca173567cdb
+-----------------------------------------------------------------------------------------------------------
