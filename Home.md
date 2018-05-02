@@ -1765,3 +1765,13 @@ https://stackoverflow.com/questions/34275076/use-locale-ltr-rtl-for-gravity-in-t
 animated value android
 https://medium.com/mindorks/android-property-animation-the-valueanimator-4ca173567cdb
 -----------------------------------------------------------------------------------------------------------
+New Dagger 2.11
+https://medium.com/@iammert/new-android-injector-with-dagger-2-part-1-8baa60152abe
+https://proandroiddev.com/dagger-2-annotations-binds-contributesandroidinjector-a09e6a57758f
+-----------------------------------------------------------------------------------------------------------
+Week Reference
+https://medium.com/google-developer-experts/finally-understanding-how-references-work-in-android-and-java-26a0d9c92f83
+-----------------------------------------------------------------------------------------------------------
+Name Convention 
+https://github.com/umesh0492/android-guidelines/blob/master/project_and_code_guidelines.md
+-----------------------------------------------------------------------------------------------------------
