@@ -1775,3 +1775,9 @@ https://medium.com/google-developer-experts/finally-understanding-how-references
 Name Convention 
 https://github.com/umesh0492/android-guidelines/blob/master/project_and_code_guidelines.md
 -----------------------------------------------------------------------------------------------------------
+viewpager and tablayout android example
+https://www.journaldev.com/12958/android-tablayout-viewpager
+-----------------------------------------------------------------------------------------------------------
+navigation bottom navigation android example
+https://medium.com/@hitherejoe/exploring-the-android-design-support-library-bottom-navigation-drawer-548de699e8e0
+-----------------------------------------------------------------------------------------------------------
