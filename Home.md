@@ -1781,3 +1781,14 @@ https://www.journaldev.com/12958/android-tablayout-viewpager
 navigation bottom navigation android example
 https://medium.com/@hitherejoe/exploring-the-android-design-support-library-bottom-navigation-drawer-548de699e8e0
 -----------------------------------------------------------------------------------------------------------
+Flavors
+https://medium.com/@iammert/android-product-flavors-1ef276b2bbc1
+https://proandroiddev.com/advanced-android-flavors-part-2-enter-flavor-dimensions-4ad7f486f6
+https://www.androidauthority.com/building-multiple-flavors-android-app-706436/
+-----------------
+exception
+Error:All flavors must now belong to a named flavor dimension. Learn more at https://d.android.com/r/tools/flavorDimensions-missing-error-message.html
+
+https://stackoverflow.com/questions/44105127/android-studio-3-0-flavor-dimension-issue
+-----------------------------------------------------------------------------------------------------------
+
