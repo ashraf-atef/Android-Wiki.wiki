@@ -1791,4 +1791,28 @@ Error:All flavors must now belong to a named flavor dimension. Learn more at htt
 
 https://stackoverflow.com/questions/44105127/android-studio-3-0-flavor-dimension-issue
 -----------------------------------------------------------------------------------------------------------
+Solve Proguard Warnings and obfuscation problems
 
+--stacktrace --scan
+
+android Error:org.gradle.api.internal.artifacts.ivyservice.DefaultLenientConfiguration$ArtifactResolveException: Could not resolve all files for configuration ':classpath'.
+https://github.com/gradle/gradle/issues/3367
+https://docs.gradle.org/current/release-notes.html#timeouts-for-http/https-requests
+https://github.com/gradle/gradle/pull/3268
+https://github.com/gradle/gradle/issues/3370
+https://github.com/bisq-network/bisq-statsnode/commit/0e91a6b108b487b46eca13272ad3802183bcb200
+
+Warning:com.birbit.android.jobqueue.scheduling.GcmJobSchedulerService: can't find superclass or interface com.google.android.gms.gcm.GcmTaskService
+https://github.com/evernote/android-job/issues/58
+
+Warning:okio.DeflaterSink: can't find referenced class org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
+https://github.com/square/okio/issues/60 (put the answer in proguard)
+
+Warning: retrofit2.Platform$Java8: can't find referenced class org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
+https://stackoverflow.com/questions/36010942/getting-warnings-with-proguard-with-external-libraries
+----------------------------------------------------
+oproguard changes retrofit responses
+https://github.com/square/retrofit/issues/117
+http://square.github.io/retrofit/
+https://www.guardsquare.com/en/proguard/manual/examples
+-----------------------------------------------------------------------------------------------------------
