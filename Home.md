@@ -1816,3 +1816,9 @@ https://github.com/square/retrofit/issues/117
 http://square.github.io/retrofit/
 https://www.guardsquare.com/en/proguard/manual/examples
 -----------------------------------------------------------------------------------------------------------
+getting dimensions programatically bigger than in xml in android
+https://stackoverflow.com/questions/14540293/get-dimension-from-xml-and-set-text-size-in-runtime
+-----------------------------------------------------------------------------------------------------------
+include github project as module in android studio
+https://medium.com/@deepakpk/how-to-add-a-git-android-library-project-as-a-sub-module-c713a653ab1f
+-----------------------------------------------------------------------------------------------------------
