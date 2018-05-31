@@ -1822,3 +1822,5 @@ https://stackoverflow.com/questions/14540293/get-dimension-from-xml-and-set-text
 include github project as module in android studio
 https://medium.com/@deepakpk/how-to-add-a-git-android-library-project-as-a-sub-module-c713a653ab1f
 -----------------------------------------------------------------------------------------------------------
+how to use enum to attr in android programatically
+https://stackoverflow.com/questions/18382559/how-to-get-an-enum-which-is-created-in-attrs-xml-in-code
