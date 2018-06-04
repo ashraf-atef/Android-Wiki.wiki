@@ -1824,3 +1824,8 @@ https://medium.com/@deepakpk/how-to-add-a-git-android-library-project-as-a-sub-m
 -----------------------------------------------------------------------------------------------------------
 how to use enum to attr in android programatically
 https://stackoverflow.com/questions/18382559/how-to-get-an-enum-which-is-created-in-attrs-xml-in-code
+-----------------------------------------------------------------------------------------------------------
+MultiDex
+Unable to get provider com.google.firebase.provider.FirebaseInitProvider: java.lang.ClassNotFoundException: Didn't find class "com.google.firebase.provider.FirebaseInitProvider"
+https://stackoverflow.com/questions/39825543/didnt-find-class-com-google-firebase-provider-firebaseinitprovider
+https://developer.android.com/studio/build/multidex
