@@ -1829,3 +1829,9 @@ MultiDex
 Unable to get provider com.google.firebase.provider.FirebaseInitProvider: java.lang.ClassNotFoundException: Didn't find class "com.google.firebase.provider.FirebaseInitProvider"
 https://stackoverflow.com/questions/39825543/didnt-find-class-com-google-firebase-provider-firebaseinitprovider
 https://developer.android.com/studio/build/multidex
+-----------------------------------------------------------------------------------------------------------
+how to play sounf in andorid
+https://stackoverflow.com/questions/18459122/play-sound-on-button-click-android
+-----------------------------------------------------------------------------------------------------------
+how to change tome out of retrofit
+https://stackoverflow.com/questions/29380844/how-to-set-timeout-in-retrofit-library
