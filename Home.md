@@ -1833,5 +1833,5 @@ https://developer.android.com/studio/build/multidex
 how to play sounf in andorid
 https://stackoverflow.com/questions/18459122/play-sound-on-button-click-android
 -----------------------------------------------------------------------------------------------------------
-how to change tome out of retrofit
+how to change time out of retrofit
 https://stackoverflow.com/questions/29380844/how-to-set-timeout-in-retrofit-library
