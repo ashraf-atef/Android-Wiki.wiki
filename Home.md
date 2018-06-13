@@ -1839,3 +1839,6 @@ https://stackoverflow.com/questions/29380844/how-to-set-timeout-in-retrofit-libr
 how to handle back press when alert dialog ppear in android
 https://stackoverflow.com/questions/10346011/how-to-handle-back-button-with-in-the-dialog
 -----------------------------------------------------------------------------------------------------------
+how to implemtn filterabled in android
+https://stackoverflow.com/questions/14365847/how-to-implement-getfilter-with-custom-adapter-that-extends-baseadapter
+-----------------------------------------------------------------------------------------------------------
