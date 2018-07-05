@@ -1848,3 +1848,6 @@ https://stackoverflow.com/questions/14365847/how-to-implement-getfilter-with-cus
 how to reduce apk size in android
 How you can decrease application size by 60% (In only 5 minutes)?
 https://medium.com/exploring-code/how-you-can-decrease-application-size-by-60-in-only-5-minutes-47eff3e7874e
+-----------------------------------------------------------------------------------------------------------
+white screen is displayed while switching between activities and on application launch
+https://readyandroid.wordpress.com/white-screen-is-displayed-while-switching-between-activities-and-on-application-launch/
