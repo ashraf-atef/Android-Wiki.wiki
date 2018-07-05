@@ -1810,6 +1810,9 @@ https://github.com/square/okio/issues/60 (put the answer in proguard)
 
 Warning: retrofit2.Platform$Java8: can't find referenced class org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement
 https://stackoverflow.com/questions/36010942/getting-warnings-with-proguard-with-external-libraries
+
+Warning: okhttp3.internal.platform.ConscryptPlatform: can't find referenced class org.conscrypt.OpenSSLProvider
+https://github.com/square/okhttp/issues/3922
 ----------------------------------------------------
 oproguard changes retrofit responses
 https://github.com/square/retrofit/issues/117
