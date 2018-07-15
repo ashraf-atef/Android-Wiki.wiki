@@ -1851,4 +1851,9 @@ https://medium.com/exploring-code/how-you-can-decrease-application-size-by-60-in
 -----------------------------------------------------------------------------------------------------------
 white screen is displayed while switching between activities and on application launch
 https://readyandroid.wordpress.com/white-screen-is-displayed-while-switching-between-activities-and-on-application-launch/
-
+-----------------------------------------------------------------------------------------------------------
+HOW TO STRIKE THROUGH OR CROSS OUT A TEXT IN ANDROID
+https://inducesmile.com/android-tips/android-how-to-strike-through-or-cross-out-a-text-in-android/
+-----------------------------------------------------------------------------------------------------------
+Set text in textview very blurry
+https://stackoverflow.com/questions/16586681/set-text-in-textview-very-blurry
