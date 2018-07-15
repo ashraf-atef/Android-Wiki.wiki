@@ -1857,3 +1857,6 @@ https://inducesmile.com/android-tips/android-how-to-strike-through-or-cross-out-
 -----------------------------------------------------------------------------------------------------------
 Set text in textview very blurry
 https://stackoverflow.com/questions/16586681/set-text-in-textview-very-blurry
+-----------------------------------------------------------------------------------------------------------
+unit testing with dagger 2 android
+https://medium.com/@fabioCollini/android-testing-using-dagger-2-mockito-and-a-custom-junit-rule-c8487ed01b56
