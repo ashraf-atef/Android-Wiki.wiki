@@ -1851,3 +1851,4 @@ https://medium.com/exploring-code/how-you-can-decrease-application-size-by-60-in
 -----------------------------------------------------------------------------------------------------------
 white screen is displayed while switching between activities and on application launch
 https://readyandroid.wordpress.com/white-screen-is-displayed-while-switching-between-activities-and-on-application-launch/
+
