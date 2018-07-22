@@ -1860,3 +1860,21 @@ https://stackoverflow.com/questions/16586681/set-text-in-textview-very-blurry
 -----------------------------------------------------------------------------------------------------------
 unit testing with dagger 2 android
 https://medium.com/@fabioCollini/android-testing-using-dagger-2-mockito-and-a-custom-junit-rule-c8487ed01b56
+-----------------------------------------------------------------------------------------------------------
+how to show notification in andorid 27
+https://stackoverflow.com/questions/46990995/on-android-8-1-api-27-notification-does-not-display
+-----------------------------------------------------------------------------------------------------------
+notificationcompat builder deprecated
+https://stackoverflow.com/questions/45462666/notificationcompat-builder-deprecated-in-android-o
+-----------------------------------------------------------------------------------------------------------
+how to conver class name as string to class in java
+https://stackoverflow.com/questions/12286871/how-to-convert-string-type-to-class-type-in-java
+-----------------------------------------------------------------------------------------------------------
+how to encode list of points to polyline in android
+https://stackoverflow.com/questions/43184014/google-maps-utils-how-to-decode-polylines-values-from-list
+https://developers.google.com/maps/documentation/android-sdk/utility/
+-----------------------------------------------------------------------------------------------------------
+Realm accessed from incorrect thread. anroid
+https://github.com/realm/realm-java/issues/4625
+realm.copyFromRealm(users)
+-----------------------------------------------------------------------------------------------------------
