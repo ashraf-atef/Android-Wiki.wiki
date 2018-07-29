@@ -1878,3 +1878,5 @@ Realm accessed from incorrect thread. anroid
 https://github.com/realm/realm-java/issues/4625
 realm.copyFromRealm(users)
 -----------------------------------------------------------------------------------------------------------
+how to prevent app from restart after crash in android
+https://stackoverflow.com/questions/12560590/android-app-restarts-upon-crash-force-close
