@@ -1880,3 +1880,19 @@ realm.copyFromRealm(users)
 -----------------------------------------------------------------------------------------------------------
 how to prevent app from restart after crash in android
 https://stackoverflow.com/questions/12560590/android-app-restarts-upon-crash-force-close
+-----------------------------------------------------------------------------------------------------------
+circular progress par android library
+https://github.com/dinuscxj/CircleProgressBar
+https://github.com/lopspower/CircularProgressBar
+https://github.com/sparrow007/CircularProgressbar
+-----------------------------------------------------------------------------------------------------------
+swipe row android library
+https://github.com/daimajia/AndroidSwipeLayout
+https://github.com/nikhilpanju/RecyclerViewEnhanced
+https://github.com/chthai64/SwipeRevealLayout used by abdo
+-----------------------------------------------------------------------------------------------------------
+How To Implement Flexible Night Mode In Your Android App
+https://carthrottle.io/how-to-implement-flexible-night-mode-in-your-android-app-f00f0f83b70e
+-----------------------------------------------------------------------------------------------------------
+how to make android os reopen the service with the same intent
+https://stackoverflow.com/questions/24713247/android-service-stop-when-application-is-reopened-and-closed
