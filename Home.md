@@ -1896,3 +1896,7 @@ https://carthrottle.io/how-to-implement-flexible-night-mode-in-your-android-app-
 -----------------------------------------------------------------------------------------------------------
 how to make android os reopen the service with the same intent
 https://stackoverflow.com/questions/24713247/android-service-stop-when-application-is-reopened-and-closed
+-----------------------------------------------------------------------------------------------------------
+Fatal Exception: java.lang.IllegalArgumentException
+radius must be > 0
+https://stackoverflow.com/questions/21605877/illegalargumentexception-radius-must-be-0
