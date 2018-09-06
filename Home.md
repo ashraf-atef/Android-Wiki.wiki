@@ -1900,3 +1900,46 @@ https://stackoverflow.com/questions/24713247/android-service-stop-when-applicati
 Fatal Exception: java.lang.IllegalArgumentException
 radius must be > 0
 https://stackoverflow.com/questions/21605877/illegalargumentexception-radius-must-be-0
+-----------------------------------------------------------------------------------------------------------
+Buletooth status
+09-04 17:54:58.421 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.STATE_CHANGED
+    State: android.bluetooth.adapter.action.STATE_CHANGED
+    STATE_TURNING_ON
+09-04 17:54:59.192 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+09-04 17:54:59.202 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Mode: 20
+    SCAN_MODE_NONE
+09-04 17:54:59.232 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+    Mode: 21
+    SCAN_MODE_CONNECTABLE
+09-04 17:54:59.312 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.STATE_CHANGED
+    State: android.bluetooth.adapter.action.STATE_CHANGED
+    STATE_ON
+09-04 17:54:59.482 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+    Mode: 23
+    SCAN_MODE_CONNECTABLE_DISCOVERABLE
+	
+##### When bluetooth become invisible
+09-04 17:56:59.499 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+    Mode: 21
+    SCAN_MODE_CONNECTABLE
+	
+##### When bluetooth is invisable and press visible
+09-04 18:15:38.331 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+Mode: 23
+SCAN_MODE_CONNECTABLE_DISCOVERABLE
+
+##### When turn off bluetooth
+09-04 18:16:57.508 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+    Mode: 20
+09-04 18:16:57.508 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: SCAN_MODE_NONE
+09-04 18:16:57.548 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.STATE_CHANGED
+    State: android.bluetooth.adapter.action.STATE_CHANGED
+    STATE_TURNING_OFF
+09-04 18:16:57.798 16709-16709/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.STATE_CHANGED
+    State: android.bluetooth.adapter.action.STATE_CHANGED
+    STATE_OFF
+
+#### When bluetooth turn to connectable after connectable&discoverable start with 300
+09-04 18:30:30.161 17314-17314/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
+    Mode: 23
+    SCAN_MODE_CONNECTABLE_DISCOVERABLE	
