@@ -1943,3 +1943,9 @@ SCAN_MODE_CONNECTABLE_DISCOVERABLE
 09-04 18:30:30.161 17314-17314/com.example.ashraf.nearbyadvertiser D/near_by: Action: android.bluetooth.adapter.action.SCAN_MODE_CHANGED
     Mode: 23
     SCAN_MODE_CONNECTABLE_DISCOVERABLE	
+
+
+--------------------------------------------------------------------------------------------------
+Couldn't connect to firebase project in driver app that contains module for tracking (Unsolved issue)
+Could not parse the Android Application Module's Gradle config. Resolve gradle build issues and/or resync.
+I solved it by connect manually
