@@ -1949,3 +1949,15 @@ SCAN_MODE_CONNECTABLE_DISCOVERABLE
 Couldn't connect to firebase project in driver app that contains module for tracking (Unsolved issue)
 Could not parse the Android Application Module's Gradle config. Resolve gradle build issues and/or resync.
 I solved it by connect manually
+--------------------------------------------------------------------------------------------------
+Test Generator 
+how to get all member variables in class in java
+https://stackoverflow.com/questions/2126714/java-get-all-variable-names-in-a-class
+https://docs.oracle.com/javase/tutorial/reflect/class/classMembers.html
+
+how to check field is primitive in reflection in java
+https://stackoverflow.com/questions/1891595/check-type-of-primitive-field
+
+how to make code generation in android (I will study)
+https://medium.com/@iammert/annotation-processing-dont-repeat-yourself-generate-your-code-8425e60c6657|
+--------------------------------------------------------------------------------------------------
